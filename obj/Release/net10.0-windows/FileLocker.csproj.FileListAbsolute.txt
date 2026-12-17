@@ -1,0 +1,14 @@
+C:\xampp1\htdocs\file-locker\obj\Release\net10.0-windows\FileLocker.GeneratedMSBuildEditorConfig.editorconfig
+C:\xampp1\htdocs\file-locker\obj\Release\net10.0-windows\FileLocker.AssemblyInfoInputs.cache
+C:\xampp1\htdocs\file-locker\obj\Release\net10.0-windows\FileLocker.AssemblyInfo.cs
+C:\xampp1\htdocs\file-locker\obj\Release\net10.0-windows\FileLocker.csproj.CoreCompileInputs.cache
+C:\xampp1\htdocs\file-locker\bin\Release\net10.0-windows\FileLocker.exe
+C:\xampp1\htdocs\file-locker\bin\Release\net10.0-windows\FileLocker.deps.json
+C:\xampp1\htdocs\file-locker\bin\Release\net10.0-windows\FileLocker.runtimeconfig.json
+C:\xampp1\htdocs\file-locker\bin\Release\net10.0-windows\FileLocker.dll
+C:\xampp1\htdocs\file-locker\bin\Release\net10.0-windows\FileLocker.pdb
+C:\xampp1\htdocs\file-locker\obj\Release\net10.0-windows\FileLocker.dll
+C:\xampp1\htdocs\file-locker\obj\Release\net10.0-windows\refint\FileLocker.dll
+C:\xampp1\htdocs\file-locker\obj\Release\net10.0-windows\FileLocker.pdb
+C:\xampp1\htdocs\file-locker\obj\Release\net10.0-windows\FileLocker.genruntimeconfig.cache
+C:\xampp1\htdocs\file-locker\obj\Release\net10.0-windows\ref\FileLocker.dll

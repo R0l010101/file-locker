@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- WinExe = no console window. -->
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>FileLocker</RootNamespace>
+    <AssemblyName>FileLocker</AssemblyName>
+
+    <!-- Release version: shown in the exe's properties and used by installer\build.ps1. -->
+    <Version>1.2.0</Version>
+    <Product>File Locker</Product>
+    <Description>Locks files and folders with a password</Description>
+
+    <PlatformTarget>x64</PlatformTarget>
+    <ApplicationIcon>FileLocker.ico</ApplicationIcon>
+
+    <!-- English UI only: leave out the framework's translated resource folders. -->
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The old PHP web version lives in web\ and is not part of this app. -->
+    <Compile Remove="web\**;bin\**;obj\**" />
+    <None Remove="web\**" />
+  </ItemGroup>
+
+</Project>

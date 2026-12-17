@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<title>File Locker – Paano i-install at gamitin</title>
+<style>
+  @page { size: A4; margin: 16mm 15mm; }
+  * { box-sizing: border-box; }
+  body { font: 10.5pt/1.5 "Segoe UI", Arial, sans-serif; color: #1d2330; margin: 0; }
+  h1 { font-size: 22pt; margin: 0 0 2mm; color: #2f5bea; }
+  h2 { font-size: 15pt; margin: 0 0 3mm; padding-bottom: 1.5mm; border-bottom: 2px solid #2f5bea; color: #1d2330; }
+  h3 { font-size: 11.5pt; margin: 5mm 0 1.5mm; }
+  p { margin: 0 0 2.5mm; }
+  .lead { color: #4b5563; font-size: 11pt; margin-bottom: 5mm; }
+  .cover { display: flex; gap: 6mm; align-items: center; margin-bottom: 6mm; }
+  .cover img { width: 22mm; }
+  section { page-break-before: always; }
+  section.first { page-break-before: auto; }
+  .step { display: flex; gap: 4mm; margin: 0 0 4mm; page-break-inside: avoid; }
+  .num { flex: 0 0 8mm; height: 8mm; border-radius: 50%; background: #2f5bea; color: #fff; font-weight: 700;
+         display: flex; align-items: center; justify-content: center; font-size: 11pt; }
+  .body { flex: 1; }
+  .shot { display: block; max-width: 100%; border: 1px solid #d1d5db; border-radius: 2mm; margin-top: 2mm;
+          box-shadow: 0 1mm 3mm rgba(0,0,0,.08); }
+  .w60 { max-width: 48%; } .w45 { max-width: 45%; } .w35 { max-width: 35%; } .w80 { max-width: 80%; }
+  .note { background: #eef2ff; border-left: 4px solid #2f5bea; padding: 2.5mm 4mm; border-radius: 1.5mm; margin: 3mm 0; page-break-inside: avoid; }
+  .warn { background: #fff4e5; border-left: 4px solid #f59e0b; padding: 2.5mm 4mm; border-radius: 1.5mm; margin: 3mm 0; page-break-inside: avoid; }
+  .key { display: inline-block; border: 1px solid #9ca3af; border-bottom-width: 2px; border-radius: 1mm; padding: 0 1.5mm; font-size: 9pt; background: #f9fafb; }
+  b.ui { color: #1d4ed8; }
+  table { border-collapse: collapse; width: 100%; margin: 2mm 0 4mm; font-size: 10pt; }
+  th, td { border: 1px solid #e5e7eb; padding: 1.5mm 2.5mm; text-align: left; vertical-align: top; }
+  th { background: #f3f4f6; }
+  .toc li { margin-bottom: 1mm; }
+</style>
+</head>
+<body>
+
+<section class="first">
+  <div class="cover">
+    <img src="img/logo.png" alt="">
+    <div>
+      <h1>File Locker</h1>
+      <div class="lead">Paano i-install at gamitin: lagyan ng password ang file at folder sa Windows</div>
+    </div>
+  </div>
+
+  <p>Ang <b>File Locker</b> ay naglalagay ng password sa kahit anong file o folder. Pag naka-lock, nasa <b>parehong folder</b> pa rin
+  ito, <b>pareho ang pangalan at icon</b>, may maliit na padlock lang. Walang makakabukas nito nang walang password.</p>
+
+  <ol class="toc">
+    <li><b>Pag-install</b>: isang beses lang sa bawat laptop</li>
+    <li><b>Pag-lock ng file o folder</b>: right-click → Lock with File Locker</li>
+    <li><b>Pagbukas ng naka-lock</b>: double-click → password → bubukas na</li>
+    <li><b>Ang File Locker window</b> at iba pang paalala</li>
+  </ol>
+
+  <h2 style="margin-top:7mm">Bago mag-install</h2>
+  <table>
+    <tr><th style="width:35%">Kailangan</th><td>Windows 10 o 11 (64-bit). Hindi kailangan ng admin password, internet, XAMPP o .NET.</td></tr>
+    <tr><th>Installer</th><td><b>FileLocker-Setup-1.2.0.exe</b> (mga 35 MB). Kopyahin sa laptop gamit ang USB o Google Drive.
+      Iwasan ang email kasi bina-block ng Gmail ang <code>.exe</code>.</td></tr>
+    <tr><th>Saan napupunta</th><td>Para sa Windows account mo lang: <code>%LOCALAPPDATA%\Programs\File Locker</code></td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>1. Pag-install</h2>
+
+  <div class="step"><div class="num">1</div><div class="body">
+    <p>I-double-click ang <b>FileLocker-Setup-1.2.0.exe</b>.</p>
+    <div class="warn">Kung lumabas ang <b>"Windows protected your PC"</b>, i-click ang <b class="ui">More info</b>, tapos <b class="ui">Run anyway</b>.
+    Normal ito: lumalabas ito kasi walang binayarang code-signing certificate ang installer.</div>
+    <p>Kung may <b>Select Destination Location</b> na page, i-click lang ang <b class="ui">Next</b>.</p>
+  </div></div>
+
+  <div class="step"><div class="num">2</div><div class="body">
+    <p>Iwanang naka-check ang dalawang option, tapos i-click ang <b class="ui">Next</b>.</p>
+    <ul style="margin:0 0 1mm">
+      <li><b>Add "Lock with File Locker" to the right-click menu</b>: para makapag-lock mula mismo sa File Explorer.</li>
+      <li><b>Create a desktop shortcut</b>: File Locker icon sa Desktop.</li>
+    </ul>
+    <img class="shot w60" src="img/install-1-options.png" alt="">
+  </div></div>
+
+  <div class="step"><div class="num">3</div><div class="body">
+    <p>I-click ang <b class="ui">Install</b>. Ilang segundo lang ito.</p>
+    <img class="shot w60" src="img/install-2-ready.png" alt="">
+  </div></div>
+
+  <div class="step"><div class="num">4</div><div class="body">
+    <p>I-click ang <b class="ui">Finish</b>. Tapos na, at pwede nang gamitin.</p>
+    <img class="shot w60" src="img/install-3-finish.png" alt="">
+  </div></div>
+</section>
+
+<section>
+  <h2>2. Pag-lock ng file o folder</h2>
+
+  <div class="step"><div class="num">1</div><div class="body">
+    <p>Buksan sa <b>File Explorer</b> ang folder kung nasaan ang file o folder na ila-lock.</p>
+    <img class="shot w80" src="img/use-1-before.png" alt="">
+  </div></div>
+
+  <div class="step"><div class="num">2</div><div class="body">
+    <p><b>I-right-click</b> ang file o folder, tapos i-click ang <b class="ui">Show more options</b>, tapos <b class="ui">Lock with File Locker</b>.</p>
+    <div class="note">Mas mabilis: pindutin ang <span class="key">Shift</span> habang nagra-right-click para diretso nang lumabas ang menu na ito.</div>
+    <img class="shot w35" src="img/use-2-menu.png" alt="">
+  </div></div>
+
+  <div class="step"><div class="num">3</div><div class="body">
+    <p>Ilagay ang password nang dalawang beses (hindi bababa sa 6 na character), tapos i-click ang <b class="ui">Lock</b>.</p>
+    <img class="shot w45" src="img/use-3-password.png" alt="">
+    <div class="note"><b>Remember password on this PC</b> (optional): pag naka-check, hindi na magtatanong ng password ang laptop na ito
+    pag binuksan mo ang file. Pero kahit sinong naka-login sa Windows account mo ay mabubuksan din ito.
+    Huwag i-check kung gusto mong laging humingi ng password.</div>
+  </div></div>
+
+  <div class="step"><div class="num">4</div><div class="body">
+    <p>Tapos na. Nasa parehong folder pa rin ito, pareho ang pangalan at icon, at may <b>maliit na padlock</b> na.
+    Sa <i>Type</i>, makikita ang <b>Locked XLSX file</b> o <b>Locked folder</b>.</p>
+    <img class="shot w80" src="img/use-4-locked.png" alt="">
+  </div></div>
+</section>
+
+<section>
+  <h2>3. Pagbukas ng naka-lock na file o folder</h2>
+
+  <div class="step"><div class="num">1</div><div class="body">
+    <p><b>I-double-click</b> ang naka-lock na file o folder. Ito lang ang lalabas:</p>
+    <img class="shot w35" src="img/use-5-unlock.png" alt="">
+  </div></div>
+
+  <div class="step"><div class="num">2</div><div class="body">
+    <p>Ilagay ang password, tapos i-click ang <b class="ui">Unlock</b>. Bubukas na agad ang file: Excel para sa Excel file,
+    Word para sa Word file, at File Explorer para sa folder.</p>
+    <p>Kapag mali ang password, lalabas ang <b>"Wrong password. Try again."</b> at pwede mong subukan ulit.</p>
+  </div></div>
+
+  <div class="warn"><b>Pagkatapos buksan, naka-unlock na ang file.</b> Para i-lock ulit, i-right-click ito at piliin ang
+  <b class="ui">Lock with File Locker</b> (gaya ng sa Part 2).</div>
+</section>
+
+<section>
+  <h2>4. Ang File Locker window</h2>
+  <p>Buksan ang <b>File Locker</b> sa Desktop o sa Start menu para makita ang lahat ng naka-lock mo.</p>
+  <img class="shot" style="max-width:66%" src="img/use-6-app.png" alt="">
+  <table style="margin-top:4mm">
+    <tr><th style="width:32%">Button</th><th>Gamit</th></tr>
+    <tr><td><b>Lock files… / Lock folder…</b></td><td>Pumili ng file o folder na ila-lock. Pwede ring i-drag ang file o folder papunta sa window.</td></tr>
+    <tr><td><b>Unlock</b></td><td>I-unlock at buksan ang napiling item. Pwede ring i-double-click ito sa listahan.</td></tr>
+    <tr><td><b>Unlock a locked file…</b></td><td>Magbukas ng naka-lock na file na galing sa ibang PC.</td></tr>
+    <tr><td><b>Show in folder</b></td><td>Buksan ang folder kung nasaan ang naka-lock na item.</td></tr>
+    <tr><td><b>Forget saved password</b></td><td>Burahin ang password na naka-save sa PC na ito (Remember password). Naka-lock pa rin ang item.</td></tr>
+    <tr><td><b>Remove from list</b></td><td>Alisin sa listahan lang. Hindi nito ina-unlock o binubura ang file.</td></tr>
+  </table>
+
+  <h2 style="margin-top:8mm">Mahalagang paalala</h2>
+  <div class="warn"><b>Kapag nakalimutan ang password, hindi na mabubuksan ang file.</b> Walang paraan para ma-recover ito.
+  Isulat o i-save ang password sa ligtas na lugar.</div>
+  <ul>
+    <li><b>Ilipat sa ibang PC:</b> pwedeng kopyahin ang naka-lock na file sa ibang laptop na may File Locker, at mabubuksan ito roon gamit ang parehong password.</li>
+    <li><b>Hindi pwedeng i-lock</b> ang buong Desktop, Documents, Downloads, user folder, Windows folder o buong drive, para hindi masira ang Windows. Mga folder <i>sa loob</i> ng mga iyon ang pwede.</li>
+    <li><b>Para tanggalin ang app:</b> Settings → Apps → Installed apps → File Locker → Uninstall. Hindi nito binubura o ina-unlock ang mga naka-lock mong file.</li>
+    <li><b>Para mag-update:</b> patakbuhin lang ang bagong installer. Hihilingin nitong isara muna ang File Locker kung bukas.</li>
+  </ul>
+</section>
+
+</body>
+</html>
